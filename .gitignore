@@ -1,0 +1,18 @@
+# Python cache and virtual environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter and macOS files
+.ipynb_checkpoints/
+.DS_Store
+
+# Local credentials and secrets
+.env
+.env.*
+.aws/
+.streamlit/secrets.toml
+
+# Employment data is loaded from S3
+/canada_employment.csv
